@@ -1,0 +1,110 @@
+body{
+    text-align: justify;
+    background-color: cornflowerblue;
+    flex-direction: column;
+    display: flex;
+    min-height: 100vh;
+    overflow-x: hidden;
+    
+    
+
+}
+main{
+    flex: 1;
+}
+.fahh{
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.6);
+    margin: 0;
+    width: 100%;
+    box-sizing: border-box;
+}
+#fa{
+    height: 420px;
+    object-fit: cover;
+}
+#faa{
+    height: 420px;
+    object-fit: cover;
+}
+#faaa{
+    object-fit: cover;
+    
+}
+.di1{
+    
+    justify-content: space-between;
+}
+.di21{
+    justify-content: space-around;
+    display: flex;
+
+}
+.buu1{
+    width:100%;
+    max-width: 160px;
+    text-align: center;
+    background-color:white;
+    padding: 30px;
+    border-radius: 15px;
+    padding: 35px 35px 25px 35px; 
+    margin: 20px auto;
+    
+    
+}
+.bu1u{
+    
+}
+.late1{
+    display: flex;
+}
+#la1{
+    width: 100%;
+    object-fit: cover;
+}
+#la2{
+    width: 100%;
+    object-fit: cover;
+}
+.fu{
+    color: chartreuse;
+}
+.baki{
+    background-image: url(ima1.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+    color: aliceblue;
+}
+.kiba{
+    color: black;
+}
+.reg11{
+    background-color: white;
+    text-align:left;
+    width: 100%;
+    max-width: 700px;
+    border-radius: 25px;
+    padding: 30px;
+    margin: 20px auto;
+    box-sizing: border-box;
+    box-shadow: 0 170px 170px rgba(58, 244, 12, 0.922);
+  
+}
+.reg11 form div{
+    gap: 12px;
+    display: flex;
+    flex-direction: column;
+    
+}
+#bato1:active{
+    background-color: greenyellow;
+}
+#bato2:active{
+    background-color: red;
+}
+#gen{
+    flex-direction: row;  
+}
